@@ -1,31 +1,123 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jawwad Ahmed Khan - SEO Specialist Portfolio</title>
-    <meta name="description" content="Professional SEO specialist portfolio showcasing expertise in technical SEO, content optimization, and digital marketing strategies." />
-    
-    <!-- React and ReactDOM -->
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-    
-    <!-- Three.js for 3D effects -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    
-    <!-- Babel for JSX transformation -->
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-    
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jawad Ahmed Khan — SEO Specialist, Web Developer & AI Automation Builder</title>
+<meta name="description" content="Jawad Ahmed Khan helps businesses get found on Google, load fast, and turn visitors into enquiries with SEO, web development and AI automation. Based in Islamabad, Pakistan.">
+<style>
+:root{--bg:#070b14;--card:#0e1626;--line:#1e2b45;--text:#eef3ff;--muted:#a9b7d0;--accent:#37d99a;--accent2:#58a6ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#123524 0,transparent 60%),radial-gradient(800px 500px at -10% 10%,#10294f 0,transparent 55%),var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:var(--text)}.logo span{color:var(--accent)}
+.links{display:flex;gap:18px;flex-wrap:wrap}.links a{color:var(--muted);font-size:15px}
+.hero{padding:64px 0 44px}
+.badge{display:inline-block;border:1px solid var(--line);background:rgba(255,255,255,.04);padding:6px 12px;border-radius:999px;color:var(--accent);font-size:14px;font-weight:600}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:18px 0 14px;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--muted);max-width:760px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;font-weight:700;border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.04)}
+.btn.primary{background:var(--accent);color:#04120b;border-color:var(--accent)}
+section{padding:42px 0}
+h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);max-width:720px;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:22px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:0 0 8px;font-size:20px}.card p{color:var(--muted);margin:0}
+.card ul{color:var(--muted);padding-left:18px;margin:12px 0 0}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:14px;background:rgba(255,255,255,.03)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:22px}
+.step{border-left:3px solid var(--accent);padding:4px 0 4px 16px}.step b{display:block;margin-bottom:4px}.step p{color:var(--muted);margin:0}
+.note{border:1px solid var(--line);border-radius:16px;padding:18px 20px;color:var(--muted);background:rgba(255,255,255,.03)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:15px}
+@media(max-width:640px){.hero{padding-top:36px}.links{gap:12px}}
+</style>
 </head>
 <body>
-    <div id="root"></div>
-    
-    <!-- React Application Script -->
-    <script type="text/babel" src="app.js"></script>
+<div class="wrap">
+<nav>
+  <a class="logo" href="#">Jawad Ahmed <span>Khan</span></a>
+  <div class="links">
+    <a href="#services">Services</a><a href="#projects">Projects</a><a href="#tools">Tools</a><a href="#process">Process</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="badge">SEO · Web Development · AI Automation — Islamabad, Pakistan</span>
+  <h1>I help businesses get found on Google, load fast, and <span class="grad">turn visitors into enquiries.</span></h1>
+  <p class="lead">I'm Jawad Ahmed Khan, an SEO specialist who also builds websites and practical AI automation. That means one person can fix your visibility, your website, and your follow-up — instead of three freelancers blaming each other.</p>
+  <div class="cta">
+    <a class="btn primary" href="#contact">Start a project</a>
+    <a class="btn" href="demo-projects/local-seo-audit-checklist/">Try the Local SEO demo</a>
+    <a class="btn" href="https://github.com/jawwadahmedkhan">View GitHub</a>
+  </div>
+</header>
+
+<section id="services">
+  <h2>Services</h2>
+  <p class="sub">SEO is the centre. Web development and automation support it, so traffic has somewhere fast to land and enquiries do not slip away.</p>
+  <div class="grid">
+    <article class="card"><span class="tag">SEO</span><h3>Search visibility</h3><p>Technical, on-page and Local SEO built around real searches, not vanity reports.</p>
+      <ul><li>Technical &amp; on-page SEO audits</li><li>Local SEO &amp; Google Business Profile</li><li>Keyword &amp; competitor research</li><li>Schema and content optimisation</li></ul></article>
+    <article class="card"><span class="tag">Web Development</span><h3>Fast, clean websites</h3><p>Responsive websites and landing pages that load quickly and make the next step obvious.</p>
+      <ul><li>WordPress &amp; Shopify</li><li>HTML, CSS &amp; front-end builds</li><li>Speed optimisation</li><li>Portfolio &amp; service pages</li></ul></article>
+    <article class="card"><span class="tag">AI Automation</span><h3>Faster follow-up</h3><p>Practical automation that replies sooner and reduces manual work, with a human always able to step in.</p>
+      <ul><li>Chat &amp; message flows</li><li>Lead capture &amp; routing</li><li>Workflow automation</li><li>AI-assisted content systems</li></ul></article>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects &amp; demos</h2>
+  <p class="sub">Public work you can open and test. Demo projects are labelled as demos — no fake client results, fake reviews, or ranking guarantees.</p>
+  <div class="grid">
+    <article class="card"><span class="tag">Demo project</span><h3>Local SEO Audit Checklist</h3><p>An interactive tool that scores a local business across Google Business Profile, reviews, website SEO and citations, then produces a copy-ready priority fix list.</p>
+      <p style="margin-top:14px"><a href="demo-projects/local-seo-audit-checklist/">Open the demo →</a></p></article>
+    <article class="card"><span class="tag">GitHub</span><h3>Public code &amp; experiments</h3><p>SEO, web development and automation work in progress, added gradually as genuine projects are built.</p>
+      <p style="margin-top:14px"><a href="https://github.com/jawwadahmedkhan">github.com/jawwadahmedkhan →</a></p></article>
+    <article class="card"><span class="tag">Coming next</span><h3>More proof, built in public</h3><p>GBP checklist tools, WordPress speed demos and AI lead-response systems are being added a little at a time.</p></article>
+  </div>
+</section>
+
+<section id="tools">
+  <h2>Tools I work with</h2>
+  <div class="pills">
+    <span class="pill">Google Search Console</span><span class="pill">Google Analytics</span><span class="pill">Google Business Profile</span>
+    <span class="pill">WordPress</span><span class="pill">Shopify</span><span class="pill">HTML</span><span class="pill">CSS</span>
+    <span class="pill">JavaScript</span><span class="pill">Python basics</span><span class="pill">Screaming Frog</span>
+    <span class="pill">Rank Math</span><span class="pill">Yoast SEO</span><span class="pill">Canva</span><span class="pill">AI tools</span>
+  </div>
+</section>
+
+<section id="process">
+  <h2>How I work</h2>
+  <div class="steps">
+    <div class="step"><b>1. Audit first</b><p>Find the real gaps before selling a package.</p></div>
+    <div class="step"><b>2. Fix in priority order</b><p>Highest-impact issues first, with a clear list.</p></div>
+    <div class="step"><b>3. Measure</b><p>Track visibility, speed and enquiries — not guesses.</p></div>
+    <div class="step"><b>4. Improve</b><p>Keep what works, change what does not.</p></div>
+  </div>
+  <p class="note" style="margin-top:24px">Honest rule: I do not publish invented rankings, reviews or client results. Proof here is the work itself, and client results are only shown with real evidence.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">Tell me what your business does, where your customers search, and what is not working. I will reply with the first fixes I would make.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://www.upwork.com/freelancers/~01449dba2630d968e7?mp_source=share">Hire me on Upwork</a>
+    <a class="btn" href="https://wa.me/923180840075">WhatsApp</a>
+    <a class="btn" href="https://www.instagram.com/jawwad_ahmed_khan93/">Instagram</a>
+    <a class="btn" href="https://github.com/jawwadahmedkhan">GitHub</a>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Jawad Ahmed Khan · Islamabad, Pakistan · SEO Specialist · Web Developer · AI Automation Builder
+</footer>
+</div>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
