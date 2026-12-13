@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local SEO Audit Checklist — Demo by Jawad Ahmed Khan</title>
+<meta name="description" content="A free interactive Local SEO and Google Business Profile audit checklist demo. Score a local business in minutes and copy a priority fix list.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--green:#3fb950;--blue:#58a6ff;--amber:#d29922}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 20% -10%,#1f6feb33,transparent),var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:0 auto;padding:32px 18px 56px}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--blue);font-size:13px;font-weight:600}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:16px 0 10px}
+.sub{color:var(--muted);font-size:17px;line-height:1.6;max-width:720px}
+.grid{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:26px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h2{margin:0 0 6px;font-size:19px}.card p{color:var(--muted);margin:0 0 14px;line-height:1.55}
+label.item{display:flex;gap:11px;align-items:flex-start;padding:11px 10px;border-radius:10px;cursor:pointer}
+label.item:hover{background:#ffffff08}input[type=checkbox]{width:18px;height:18px;margin-top:2px;accent-color:var(--green)}
+.item small{display:block;color:var(--muted);margin-top:2px;line-height:1.45}
+.score{font-size:56px;font-weight:800;line-height:1}.bar{height:12px;background:#21262d;border-radius:999px;overflow:hidden;margin:14px 0}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--amber),var(--green));transition:width .35s}
+button{background:var(--green);color:#04150a;border:0;border-radius:10px;padding:12px 16px;font-weight:700;cursor:pointer;width:100%;margin-top:10px}
+button.secondary{background:#21262d;color:var(--text);border:1px solid var(--line)}
+#fixes{white-space:pre-wrap;background:#0d1117;border:1px solid var(--line);border-radius:12px;padding:14px;color:#c9d1d9;font-size:14px;line-height:1.6;min-height:120px}
+footer{color:var(--muted);margin-top:26px;line-height:1.6;font-size:14px}
+.sticky{position:sticky;top:18px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<span class="badge">Demo project · Local SEO</span>
+<h1>Local SEO Audit Checklist</h1>
+<p class="sub">Score a local business in a few minutes. Tick what is already done — the tool turns everything unticked into a priority fix list you can copy into an audit or outreach message.</p>
+
+<div class="grid">
+<div id="sections"></div>
+<aside class="card sticky">
+<h2>Your score</h2>
+<div class="score"><span id="score">0</span><span style="font-size:22px;color:var(--muted)">/100</span></div>
+<div class="bar"><i id="bar"></i></div>
+<p id="verdict">Tick items to see where this business stands.</p>
+<h2 style="margin-top:20px">Priority fixes</h2>
+<div id="fixes">No fixes yet — tick what is already done.</div>
+<button id="copy">Copy fix list</button>
+<button class="secondary" id="reset">Reset checklist</button>
+</aside>
+</div>
+
+<footer>
+Built by <strong>Jawad Ahmed Khan</strong> — SEO Specialist · Web Developer · AI Automation Builder, Islamabad, Pakistan.<br>
+This is a clearly labelled demo project. It does not use client data and does not promise any ranking result.
+</footer>
+</main>
+<script>
+const DATA=[
+["Google Business Profile","The listing customers see first on Google Maps.",[
+["Primary category matches the main service","Wrong primary category is the most common Maps visibility leak."],
+["Business name is clean, with no keyword stuffing","Stuffed names risk suspension and look spammy."],
+["Hours, phone and website link are correct","One wrong digit sends ready-to-buy customers elsewhere."],
+["Services and service areas are fully listed","Each listed service is a chance to match a search."],
+["Fresh photos added in the last 30 days","Active listings earn more calls and direction requests."]]],
+["Reviews & Trust","Reviews decide who gets the call when rankings are close.",[
+["Review count is competitive for the area","Compare with the top 3 Map Pack competitors, not the city average."],
+["Average rating is 4.5 or higher","Below that, customers keep scrolling."],
+["Owner replies to recent reviews","Replies signal an active, caring business."],
+["A simple review-request process exists","QR card, SMS or WhatsApp link after every job."]]],
+["Website & On-Page SEO","The website must confirm what the listing promises.",[
+["Homepage title includes service + city","Example: Dentist in Houston Heights | Clinic Name."],
+["Each core service has its own page","One generic services page cannot rank for every service."],
+["Name, address and phone match the GBP exactly","NAP consistency builds local trust signals."],
+["Online booking or click-to-call is obvious on mobile","Most local searches happen on a phone, ready to act."],
+["LocalBusiness schema is installed","Helps search engines understand the business entity."]]],
+["Citations & Consistency","Directories should tell one consistent story.",[
+["Major directories show the same NAP details","Old addresses and numbers dilute trust."],
+["No duplicate listings for the same location","Duplicates split reviews and confuse customers."],
+["Social profiles link back to the website","Consistent branding across every profile."]]]
+];
+const sections=document.getElementById('sections');
+DATA.forEach(([title,desc,items],si)=>{
+ const card=document.createElement('section');card.className='card';card.style.marginBottom='18px';
+ card.innerHTML=`<h2>${title}</h2><p>${desc}</p>`;
+ items.forEach(([label,hint],ii)=>{
+  const l=document.createElement('label');l.className='item';
+  l.innerHTML=`<input type="checkbox" data-s="${si}" data-i="${ii}"><span>${label}<small>${hint}</small></span>`;
+  card.appendChild(l);
+ });
+ sections.appendChild(card);
+});
+const boxes=[...document.querySelectorAll('input[type=checkbox]')];
+function update(){
+ const done=boxes.filter(b=>b.checked).length;
+ const score=Math.round(done/boxes.length*100);
+ document.getElementById('score').textContent=score;
+ document.getElementById('bar').style.width=score+'%';
+ document.getElementById('verdict').textContent=
+  score===0?'Tick items to see where this business stands.':
+  score<40?'Weak local presence — several quick wins are available.':
+  score<70?'Decent base, but clear gaps are costing calls.':
+  score<100?'Strong presence — polish the remaining gaps.':
+  'Excellent — every checklist item is covered.';
+ const missing=boxes.filter(b=>!b.checked).map(b=>{
+   const [label]=DATA[b.dataset.s][2][b.dataset.i];
+   return `• [${DATA[b.dataset.s][0]}] ${label}`;
+ });
+ document.getElementById('fixes').textContent=
+  missing.length?`Local SEO score: ${score}/100\n\nPriority fixes:\n${missing.join('\n')}`:
+  `Local SEO score: 100/100\n\nNo fixes left on this checklist.`;
+}
+boxes.forEach(b=>b.addEventListener('change',update));update();
+document.getElementById('copy').onclick=async e=>{
+ try{await navigator.clipboard.writeText(document.getElementById('fixes').textContent);e.target.textContent='Copied ✓';}
+ catch{e.target.textContent='Select the text and copy manually';}
+ setTimeout(()=>e.target.textContent='Copy fix list',1800);
+};
+document.getElementById('reset').onclick=()=>{boxes.forEach(b=>b.checked=false);update();};
+</script>
+</body>
+</html>
