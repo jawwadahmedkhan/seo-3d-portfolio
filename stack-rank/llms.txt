@@ -1,26 +1,39 @@
 # Stack & Rank
 
-> Websites that rank. Rankings that convert. Web development, local SEO and Google Business Profile fixes for local businesses.
+> Websites that rank. Rankings that convert. Stack & Rank helps small local businesses and Shopify stores get found, trusted and contacted through web development, local SEO, Google Business Profile fixes, Shopify speed/SEO and AI search visibility foundations.
 
-Founder: Jawad Ahmed Khan, Islamabad, Pakistan. Clients served worldwide online.
+Founder: Jawad Ahmed Khan, Islamabad, Pakistan. Clients served worldwide online, including Pakistan, the UK and the US.
+Hours: Monday-Saturday, 09:00-23:00 Pakistan Time.
+Pricing: free mini-check first; one defined micro-fix $19; founding Maps & Website Quick Fix $29 for first clients. Larger work is quoted after the check.
+Limits: rankings, sales and AI citations are never guaranteed. No fake reviews, bulk backlinks or password sharing; access is through manager, staff or collaborator invites.
+
+## Best for
+- Local businesses with wrong Google hours, phone, booking link, categories, services, photos or unanswered reviews.
+- Small Shopify stores with slow mobile product pages, oversized images, app bloat, weak product titles or missing alt text.
+- Businesses whose name, services, prices, location or contact details are inconsistent across website, Google Business Profile and social profiles.
 
 ## Services
-- Google Listing Micro-Fix: $19, done within 24 hours (hours, phone, booking link, categories, photos)
-- Maps & Website Quick Fix: $29 founding price for first clients
-- Website development for local businesses
-- AI search visibility foundation: schema markup, FAQ content, entity setup
+- Google Listing Micro-Fix: $19, one defined fix within 24 hours after access.
+- Maps & Website Quick Fix: $29 founding price for first clients, with before/after evidence.
+- Website development for local businesses.
+- Shopify speed and product-page SEO fixes from $19.
+- AI search visibility foundation from $19: entity consistency, FAQ content, schema markup, llms.txt and crawler-access checks.
 
-## Offer pages
-- Shopify speed & SEO fix: https://jawwadahmedkhan.github.io/seo-3d-portfolio/stack-rank/shopify-speed-seo.html
+## Pages
+- Home: https://jawwadahmedkhan.github.io/seo-3d-portfolio/stack-rank/
 - Google Maps / Business Profile fix: https://jawwadahmedkhan.github.io/seo-3d-portfolio/stack-rank/google-maps-fix.html
+- Shopify speed & SEO fix: https://jawwadahmedkhan.github.io/seo-3d-portfolio/stack-rank/shopify-speed-seo.html
 - AI search visibility (GEO) foundation: https://jawwadahmedkhan.github.io/seo-3d-portfolio/stack-rank/ai-visibility-geo.html
+- Sitemap: https://jawwadahmedkhan.github.io/seo-3d-portfolio/stack-rank/sitemap.xml
 
-## Contact
-- WhatsApp: +92 318 0840075
+## Contact and profiles
+- WhatsApp: +92 318 0840075 — https://wa.me/923180840075
 - Email: studio93beats@gmail.com
 - Instagram: https://www.instagram.com/stackandrank (DM AUDIT for a free check)
 - Facebook: https://www.facebook.com/stackandrank
-- Threads: https://www.threads.net/@stackandrank
+- Threads: https://www.threads.com/@stackandrank
 - X: https://x.com/stackandrank
 - Pinterest: https://www.pinterest.com/stackandrank/
 - Upwork: https://www.upwork.com/freelancers/~019249a0f9958eb9b0
+- GitHub: https://github.com/jawwadahmedkhan
+- Quora: https://www.quora.com/profile/Jawwad-Ahmed-152
